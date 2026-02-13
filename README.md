@@ -12,10 +12,28 @@
 :camera::camera::camera::camera::camera::camera::camera:
 *Start with Smile*:smile::smile:
 
-* Fork the repository
-* Open `customize.json` and replace name/wish-message/image with your own
-* Turn on GitHub pages for the repository (Settings > GitHub Pages)
-* Send the URL that you get at the above step to your friend
+### Cách dùng template (Use this template)
+
+1. **Tạo repo mới từ template**  
+   Trên trang GitHub của repo này → nút **"Use this template"** → **"Create a new repository"**
+
+2. **Chỉnh sửa nội dung**  
+   Mở `customize.json` và thay:
+   - `name` — tên người nhận
+   - `greetingText` — lời chào đầu
+   - `wishText` — lời chúc cuối
+   - `imagePath` — ảnh chính
+   - `images` — danh sách ảnh gallery
+   - `musicPath` — đường dẫn file nhạc
+
+3. **Chỉnh câu chuyện**  
+   Mở `index.html` và sửa các đoạn `idea-1` đến `idea-5` trong class `.five`
+
+4. **Deploy lên GitHub Pages**  
+   Settings → Pages → Source: **Deploy from a branch** → Branch: `main` → Save
+
+5. **Gửi link**  
+   URL dạng `https://[username].github.io/[repo-name]/` gửi cho người thương
 
 
 ## Contributing
